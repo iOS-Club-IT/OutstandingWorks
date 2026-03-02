@@ -1,3 +1,6 @@
 [submodule "Macintustin_CCCC2025"]
 	path = Macintustin_CCCC2025
 	url = https://github.com/RamessesN/Macintustin
+[submodule "Treversi_SSC2026"]
+	path = Treversi_SSC2026
+	url = https://github.com/RyanSanchez-7115/SSC2026-Treversi.git
